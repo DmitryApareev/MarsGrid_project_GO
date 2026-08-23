@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS snapshots;
+DROP TABLE IF EXISTS simulation_events;
+DROP TABLE IF EXISTS simulation_runs;
+DROP TABLE IF EXISTS resources;
+DROP TABLE IF EXISTS systems;
+DROP TABLE IF EXISTS colonies;
